@@ -2,6 +2,8 @@ import sys
 from pathlib import Path
 
 def argumentos() -> Path:
+    #diseño profesor
+
     """METODO QUE USAMOS PARA VERIFICAR QUE EL COMANDO TIENE 2 ARGUMENTOS"""
     # Lo primero que comprobamos es que se pase un argumento
     if len(sys.argv) != 2:
@@ -47,6 +49,7 @@ def contador_luz(ruta:Path):
     esquinas = list(filter(lambda x : len(x[1])==2, luz.items()))      
     print(esquinas) 
     print(get_lado(luz))
+    return luz
     
 def get_lado(luz: dict[int, set[int]])-> list[int]:
     esquina, con = list(filter(lambda x : len(x[1])==2, luz.items()))[0] #del primer valor del diccionario 
